@@ -1,0 +1,97 @@
+PROBLEM STATEMENT:
+  Design an system to identify people behind masks, using computer vision to focus on visible features and Deep Learning models for face syntheseis or partial matching.
+
+
+Masked Face Recognition Project Setup
+✅ 1. Installed Python
+Software:
+Python 3.11.9 (64-bit)
+Why?
+Main programming language for the entire project.
+All AI libraries you'll use are Python-based.
+✅ 2. Installed Visual Studio Code (VS Code)
+Software:
+Visual Studio Code
+Why?
+Code editor where you'll write, run, and debug your Python programs.
+✅ 3. Installed VS Code Extensions
+Installed:
+✅ Python (Microsoft)
+✅ Pylance
+✅ Python Debugger
+✅ Python Environments
+Why?
+Python → Enables Python support.
+Pylance → Auto-completion and error checking.
+Python Debugger → Helps debug code.
+Python Environments → Manages Python environments.
+✅ 4. Created Project Folder
+Created:
+MaskedFaceRecognition/
+✅ 5. Created Project Structure
+MaskedFaceRecognition/
+│
+├── images/
+│   ├── registered/
+│   └── test/
+│
+├── embeddings/
+├── models/
+│
+├── main.py
+├── register.py
+├── recognize.py
+└── requirements.txt
+✅ 6. Created Virtual Environment
+Command used:
+python -m venv venv
+Folder created:
+venv/
+Purpose:
+Keeps this project's libraries separate from other Python projects.
+✅ 7. Activated Virtual Environment
+Command:
+venv\Scripts\activate
+You saw:
+(venv)
+This means all packages are being installed only for this project.
+✅ 8. Updated pip
+Command:
+python -m pip install --upgrade pip
+Updated from:
+24.0
+to
+26.1.2
+📦 Libraries Installed
+✅ NumPy
+Command:
+pip install numpy
+Purpose:
+Works with arrays and vectors.
+Stores face embeddings.
+✅ OpenCV
+Command:
+pip install opencv-python
+Purpose:
+Reads images.
+Basic image processing.
+✅ Matplotlib
+Command:
+pip install matplotlib
+Purpose:
+Displays images for testing.
+✅ InsightFace
+Command:
+pip install insightface
+Purpose:
+Provides the ArcFace face recognition model.
+✅ ONNX Runtime
+Command:
+pip install onnxruntime
+Purpose:
+Runs the ArcFace model efficiently.
+✅ scikit-learn
+Command:
+pip install scikit-learn
+Purpose:
+Calculates cosine similarity to compare face embeddings.
