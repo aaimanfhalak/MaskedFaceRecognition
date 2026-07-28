@@ -1,3 +1,4 @@
+from recognize import recognize_face
 import cv2
 from detection.detector import Detector
 
@@ -35,6 +36,8 @@ def main():
             mask_status = person["mask_status"]
             mask_confidence = person["mask_confidence"]
             face_confidence = person["face_confidence"]
+            face_crop = person["face_crop"]
+            name, similarity = recognize_face(face_crop)
 
             # Select color
             if mask_status == "with_mask":
@@ -50,11 +53,7 @@ def main():
             cv2.rectangle(frame, (x1, y1), (x2, y2), color, 2)
 
             # Display label
-            label = (
-                f"{mask_status} | "
-                f"Face:{face_confidence:.2f} | "
-                f"Mask:{mask_confidence:.2f}"
-            )
+            label = (f"{name} | "f"{mask_status} | "f"Face:{face_confidence:.2f} | "f"Mask:{mask_confidence:.2f}")
 
             cv2.putText(
                 frame,
