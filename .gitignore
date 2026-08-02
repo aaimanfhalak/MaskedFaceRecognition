@@ -1,19 +1,31 @@
-# Virtual environment
+# Virtual Environment
 venv/
 
-# Python cache
+# Python Cache
 __pycache__/
-*.pyc
+*.py[cod]
 
-# OS files
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Files
 .DS_Store
 Thumbs.db
 
-# IDE
-.vscode/
-
-# Model cache (optional)
+# InsightFace downloaded models
 .insightface/
 
-# Large model weights (if any)
+# ONNX Models
 *.onnx
+
+# Generated Embeddings
+embeddings/*.pkl
+
+# Generated Output Images
+output/
+
+# Python Environment
+.env
